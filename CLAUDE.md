@@ -5,7 +5,7 @@ A static personal website: plain HTML, CSS and JavaScript, with no build step. O
 ## Git workflow
 
 - **Always make changes on a git branch, never directly on `main`.** Before editing, create a new descriptively named branch from an up-to-date `main` (for example `git checkout main && git pull && git checkout -b climbing-video-order`).
-- Get changes into `main` through a pull request on GitHub (`kaschbacher/tarins-website`). Only commit, push or merge when asked.
+- Get changes into `main` through a pull request on GitHub (`gchiranakhon/tarins-website`, the `origin` remote; a fork of `kaschbacher/tarins-website`, used on purpose). Only commit, push or merge when asked.
 - GitHub rejects files over 100 MB. Re-encode large videos before committing; macOS's built-in `avconvert` works, e.g. `-p Preset1280x720`.
 
 ## Site layout
