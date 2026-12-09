@@ -6,9 +6,9 @@
 // The per-hold risks are re-rolled for every climb, and are split so that the
 // overall chance of falling somewhere on the way up is TOTAL_FALL_CHANCE.
 
-// Climbing videos play at 1.25x speed by default (viewers can still change it
+// Climbing videos play at 1x speed by default (viewers can still change it
 // from the video's own menu).
-const VIDEO_SPEED = 1.25;
+const VIDEO_SPEED = 1;
 
 document.addEventListener("DOMContentLoaded", () => {
     const videos = Array.from(document.querySelectorAll(".climb-section video"));
