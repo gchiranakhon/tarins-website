@@ -9,45 +9,16 @@ Let<!DOCTYPE html>
     <link rel="stylesheet" href="style.css">
     <style>
         /* Keep the banner clear of the fixed climbing-wall sidebar. */
-        .climbing-page .banner-comparison {
+        .climbing-page .banner {
             width: calc(100% - 220px);
             height: auto;
         }
 
-        .banner-comparison > img {
+        .climbing-page .banner > img {
             width: 100%;
             height: auto;
             aspect-ratio: 3 / 1;
             object-fit: cover;
-        }
-
-        .banner-comparison > .banner-original,
-        .banner-comparison:has(#banner-original:checked) > .banner-new {
-            display: none;
-        }
-
-        .banner-comparison:has(#banner-original:checked) > .banner-original {
-            display: block;
-        }
-
-        .banner-options {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: flex-end;
-            gap: 8px 16px;
-            padding: 8px 16px;
-            font-size: 0.85rem;
-        }
-
-        .banner-options label {
-            display: inline-flex;
-            align-items: center;
-            gap: 4px;
-            cursor: pointer;
-        }
-
-        .banner-options input {
-            accent-color: #6f5d4f;
         }
     </style>
 </head>
@@ -65,14 +36,9 @@ Let<!DOCTYPE html>
         </nav>
     </header>
 
-    <!-- Banner comparison -->
-    <section class="banner banner-comparison" aria-label="Climbing banner">
-        <img class="banner-new" src="images/climbing-banner.jpg" alt="Climber on a limestone cliff" width="2400" height="800">
-        <img class="banner-original" src="images/zion1.jpg" alt="Original Zion climbing banner" width="2400" height="1600">
-        <div class="banner-options" role="group" aria-label="Choose a banner">
-            <label><input type="radio" name="climbing-banner" id="banner-new" checked> New banner</label>
-            <label><input type="radio" name="climbing-banner" id="banner-original"> Original banner</label>
-        </div>
+    <!-- Banner: change src to images/zion1.jpg to restore the original. -->
+    <section class="banner" aria-label="Climbing banner">
+        <img src="images/climbing-banner.jpg" alt="Climbing banner" width="2400" height="800">
     </section>
 
     <div class="page-content">
